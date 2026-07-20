@@ -1,0 +1,8 @@
+flask
+flask-cors
+rembg[cpu]
+opencv-python-headless
+numpy
+pillow
+gunicorn
+onnxruntime
